@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    volumes:
+      - ./backend:/app
+      - ./backend/weights:/app/weights
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=/app/weights/finetuned-yolov8s.pt
+    deploy:
+      resources:
+        reservations:
+          devices: []

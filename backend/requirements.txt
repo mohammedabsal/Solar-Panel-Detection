@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+opencv-python-headless
+ultralytics
+huggingface-hub
+sahi
+numpy
+torch
